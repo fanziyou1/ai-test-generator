@@ -5,7 +5,7 @@ from openai import OpenAI
 # 创建 OpenAI 客户端，用于调用 DeepSeek 的大模型 API
 # 注意：需要把 "YOUR_API_KEY" 替换为你自己的 DeepSeek API Key
 client = OpenAI(
-    api_key="sk-0889757e2d034fdaa0faf1865bcff9e5",
+    api_key="1346328634",
     base_url="https://api.deepseek.com"
 )
 
