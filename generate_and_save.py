@@ -1,11 +1,7 @@
 import json
 import re
-from openai import OpenAI
 
-client = OpenAI(
-    api_key="sk-0889757e2d034fdaa0faf1865bcff9e5",
-    base_url="https://api.deepseek.com"
-)
+from llm_client import client
 
 def generate_test_cases(requirement: str):
     prompt = f"""

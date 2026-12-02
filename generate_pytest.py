@@ -1,13 +1,7 @@
 import re
 import subprocess
-from openai import OpenAI
 
-# 创建 OpenAI 客户端，用于调用 DeepSeek 的大模型 API
-# 注意：需要把 "YOUR_API_KEY" 替换为你自己的 DeepSeek API Key
-client = OpenAI(
-    api_key="1346328634",
-    base_url="https://api.deepseek.com"
-)
+from llm_client import client
 
 def read_file(filename):
     """读取指定文件的内容并返回字符串"""
